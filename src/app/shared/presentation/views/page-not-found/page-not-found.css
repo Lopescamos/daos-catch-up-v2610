@@ -1,0 +1,13 @@
+.page-not-found-container {
+  margin: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.home-link {
+  margin-top: 1rem;
+  text-decoration: none;
+  font-weight: 500;
+}

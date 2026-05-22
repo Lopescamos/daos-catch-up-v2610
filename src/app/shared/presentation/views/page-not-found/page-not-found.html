@@ -1,0 +1,12 @@
+<div class="page-not-found-container">
+  <h1>
+    {{ 'page-not-found.title' | translate }}
+  </h1>
+  <p>
+    {{'page-not-found.content'| translate:{ 'unavailable-route': unavailableRoute } }}
+  </p>
+  <a routerLink="/home" class="home-link">
+    {{ 'page-not-found.go-home' | translate }}
+  </a>
+
+</div>

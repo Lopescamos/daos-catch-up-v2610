@@ -1,0 +1,83 @@
+{
+  "geographic-observatories": [
+    {
+      "id": "1",
+      "name": "Observatorio Geográfico Andino",
+      "regionCode": "AND"
+    },
+    {
+      "id": "2",
+      "name": "Observatorio de la Cuenca del Amazonas",
+      "regionCode": "AMA"
+    },
+    {
+      "id": "3",
+      "name": "Observatorio del Cono Sur",
+      "regionCode": "CSU"
+    }
+  ],
+
+
+  "country-items": [
+    {
+      "id": "1",
+      "observatoryId": "1",
+      "regionCode": "AND",
+      "countryName": "Peru",
+      "officialName": "Republic of Peru",
+      "flagUrl": "https://flagcdn.com/images/flags/pe.svg",
+      "area": 1285216.0,
+      "population": 32971846,
+      "startOfWeek": "monday",
+      "registeredAt": "2026-05-19T14:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "observatoryId": "1",
+      "regionCode": "AND",
+      "countryName": "Colombia",
+      "officialName": "Republic of Colombia",
+      "flagUrl": "https://flagcdn.com/images/flags/co.svg",
+      "area": 1141748.0,
+      "population": 50882884,
+      "startOfWeek": "monday",
+      "registeredAt": "2026-05-19T14:35:00.000Z"
+    },
+    {
+      "id": "3",
+      "observatoryId": "2",
+      "regionCode": "AMA",
+      "countryName": "Brazil",
+      "officialName": "Federative Republic of Brazil",
+      "flagUrl": "https://flagcdn.com/images/flags/br.svg",
+      "area": 8515767.0,
+      "population": 212559409,
+      "startOfWeek": "monday",
+      "registeredAt": "2026-05-19T14:40:00.000Z"
+    },
+    {
+      "id": "4",
+      "observatoryId": "3",
+      "regionCode": "CSU",
+      "countryName": "Argentina",
+      "officialName": "Argentine Republic",
+      "flagUrl": "https://flagcdn.com/images/flags/ar.svg",
+      "area": 2780400.0,
+      "population": 45376763,
+      "startOfWeek": "monday",
+      "registeredAt": "2026-05-19T14:45:00.000Z"
+    },
+    {
+      "id": "5",
+      "observatoryId": "3",
+      "regionCode": "CSU",
+      "countryName": "Chile",
+      "officialName": "Republic of Chile",
+      "flagUrl": "https://flagcdn.com/images/flags/cl.svg",
+      "area": 756102.0,
+      "population": 19116209,
+      "startOfWeek": "monday",
+      "registeredAt": "2026-05-19T14:50:00.000Z"
+    }
+  ]
+}

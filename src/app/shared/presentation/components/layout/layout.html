@@ -1,0 +1,46 @@
+<mat-sidenav-container class="sidenav-container">
+  <mat-sidenav #drawer class="sidenav" fixedInViewport></mat-sidenav>
+
+  <mat-sidenav-content>
+
+    <div class="header">
+      <mat-toolbar color="primary">
+
+        <div class="toolbar-start">
+          <button mat-icon-button type="button" aria-label="Toggle sidenav" (click)="drawer.toggle()">
+            <mat-icon aria-label="Sidenav toggle icon">menu</mat-icon>
+          </button>
+
+          <img [src]="logoUrl" alt="Application Logo" class="logo"/>
+
+          <h3>South American Geographic Observatory Platform</h3>
+        </div>
+
+        <div class="toolbar-center"></div>
+
+        <div class="toolbar-end">
+
+          <a mat-button routerLink="/home">
+            {{ 'option.home' | translate }}
+          </a>
+          <a mat-button routerLink="/geographic/countries/new">
+            {{ 'option.new-country-item' | translate }}
+          </a>
+
+          <app-language-switcher/>
+
+        </div>
+
+      </mat-toolbar>
+    </div>
+
+    <div class="content-container">
+      <router-outlet/>
+    </div>
+
+    <div class="footer">
+      <app-footer/>
+    </div>
+
+  </mat-sidenav-content>
+</mat-sidenav-container>

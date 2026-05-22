@@ -1,0 +1,31 @@
+{
+  "option": {
+    "home": "Home",
+    "new-country-item": "New country item"
+  },
+
+  "authoring-phrase": {
+    "intro": "Made for",
+    "use": "using",
+    "author": "by {brand} Developer Team"
+  },
+
+  "page-not-found": {
+    "title": "Page Not Found",
+    "content": "The path {unavailable-route} is not available.",
+    "go-home": "Go Home"
+  },
+
+  "errors": {
+    "occurred": "Errors occurred"
+  },
+  "home": {
+    "title": "Our Pipelines",
+    "content": "We believe research\nis the will to conquer the impossible and that science will lead the way."
+  },
+
+  "new-country-item": {
+    "title": "Add new country",
+    "content": "."
+  }
+}

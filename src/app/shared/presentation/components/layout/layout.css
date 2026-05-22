@@ -1,0 +1,53 @@
+.sidenav-container {
+  height: 100vh;
+}
+
+.sidenav {
+  width: 300px;
+}
+
+.sidenav .mat-toolbar {
+  background: inherit;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.mat-toolbar.mat-primary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.toolbar-start {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.toolbar-center {
+  flex: 1 1 auto;
+}
+
+.toolbar-end {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+}
+
+.content-container {
+  min-height: calc(100vh - 140px);
+  padding: 1.5rem;
+}
+
+.footer {
+  width: 100%;
+}

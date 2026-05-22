@@ -1,0 +1,31 @@
+{
+  "option": {
+    "home": "Inicio",
+    "new-country-item": "Artículo de nuevo país"
+  },
+
+  "authoring-phrase": {
+    "intro": "Hecho por",
+    "use": "utilizando",
+    "author": "por el Equipo de Desarrollo de {brand}"
+  },
+
+  "page-not-found": {
+    "title": "Página no encontrada",
+    "content": "La ruta {unavailable-route} no está disponible.",
+    "go-home": "Ir al Inicio"
+  },
+
+  "errors": {
+    "occurred": "Ocurrieron errores"
+  },
+  "home": {
+    "title": "Nuestros proyectos de investigación activos",
+    "content": "Creemos que la investigación es la voluntad de conquistar lo imposible y que la ciencia marcará el camino.."
+  },
+
+  "new-country-item": {
+    "title": "Agregar nuevo país",
+    "content": "."
+  }
+}
