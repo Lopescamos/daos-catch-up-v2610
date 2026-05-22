@@ -1,0 +1,32 @@
+<mat-card class="observatory-card">
+
+  <mat-card-header>
+    <mat-card-title> {{ observatory().name }} </mat-card-title>
+    <mat-card-subtitle> Region Code: {{ observatory().regionCode }} </mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content>
+    @if (countries().length > 0) {
+      <mat-list>
+        @for (country of countries(); track country.id) {
+          <mat-list-item>
+            <div class="country-row">
+              <span> {{ country.countryName }} </span>
+              <span> Population: {{ country.population | number }} </span>
+            </div>
+          </mat-list-item>
+        }
+      </mat-list>
+    } @else {
+      <p class="empty-message"> Empty </p>
+    }
+  </mat-card-content>
+
+  <mat-card-footer>
+    <div class="footer-content">
+      <p> Total Registered Countries: {{ store.getTotalRegisteredCountries(observatory().id) }} </p>
+      <p> Accumulated Population: {{ store.getAccumulatedPopulation(observatory().id) | number }} </p>
+    </div>
+  </mat-card-footer>
+
+</mat-card>

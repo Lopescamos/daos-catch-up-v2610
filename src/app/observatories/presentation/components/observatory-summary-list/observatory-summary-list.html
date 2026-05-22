@@ -1,0 +1,11 @@
+<mat-grid-list cols="2" rowHeight="420px" gutterSize="16px">
+
+  @for (observatory of store.sources(); track observatory.id) {
+
+    <mat-grid-tile>
+      <app-observatory-summary-item [observatory]="observatory"/>
+    </mat-grid-tile>
+
+  }
+
+</mat-grid-list>

@@ -1,0 +1,18 @@
+.observatory-card {
+  width: 100%;
+}
+
+.country-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-content {
+  padding: 1rem;
+}
+
+.empty-message {
+  margin-top: 1rem;
+}
